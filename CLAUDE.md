@@ -376,7 +376,7 @@ Salt Lake Center for Science Education → 300, West High → 716
 Unknown campus names surface as an amber warning — they don't silently drop data.
 
 ### Output file
-Downloaded as `SL School District_YYYYMMDD.csv` with today's date auto-filled.
+Downloaded as `SL_School_District_YYYYMMDD.csv` (no spaces — UTA's system rejects them) with today's date auto-filled.
 No headers. Comma-delimited. Preview of first 5 rows shown before download.
 
 ---

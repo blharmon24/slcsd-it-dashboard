@@ -513,7 +513,7 @@
       <div class="nav-item" onclick="showPage('renewals', this)">Renewals <span id="rn-nav-badge" class="rn-nav-badge" style="display:none;"></span></div>
       <div class="sidebar-section">Personal</div>
       <div class="nav-item" onclick="showPage('my-tasks', this)">My Tasks</div>
-      <div class="sidebar-version">v2026.11.05.1</div>
+      <div class="sidebar-version">v2026.12.07.1</div>
     </div>
     <div class="main">
 
@@ -5482,7 +5482,7 @@ function parseCTUFile(text) {
   rowCountEl.textContent = msg;
   rowCountEl.style.color = unknownSchools.size ? '#b45309' : '#065F46';
 
-  const filename = 'SL School District_' + ctuTodayYMD() + '.csv';
+  const filename = 'SL_School_District_' + ctuTodayYMD() + '.csv';
   document.getElementById('ctu-filename-label').textContent = filename;
 
   let html = '<table style="border-collapse:collapse;font-size:11px;width:100%;">';
@@ -5517,7 +5517,7 @@ function showCTUError(msg) {
 
 function downloadCTUFile() {
   if (!ctuParsedRows.length) return;
-  const filename = 'SL School District_' + ctuTodayYMD() + '.csv';
+  const filename = 'SL_School_District_' + ctuTodayYMD() + '.csv';
   const lines = ctuParsedRows.map(r =>
     [r.reversedUid, 'Activate', '', '20300630', r.uid, r.studentId, r.schoolNum].join(',')
   );
